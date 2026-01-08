@@ -1,0 +1,17 @@
+{
+  "Provider": "PRV12345",
+  "PotentialFraud": 1,
+  "BeneID": "BENE001",
+  "ClaimID": "CLM0001",
+  "ClaimStartDt": "2024-01-01",
+  "ClaimEndDt": "2024-01-05",
+  "InscClaimAmtReimbursed": 45000,
+  "DeductibleAmtPaid": 200,
+  "ClmDiagnosisCode_1": "I10",
+  "ClmProcedureCode_1": "99223",
+  "AdmitForDays": 4,
+  "IPAnnualReimbursementAmt": 120000,
+  "OPAnnualReimbursementAmt": 25000,
+  "Age": 78,
+  "WhetherDead": 0
+}

@@ -1,0 +1,46 @@
+This is a sample unstructured Indian hospital bill that would challenge the old OCR system but work with the new two-layer approach:
+
+----------------------------------------------------------------
+FORTIS HOSPITALS
+Bangalore, Karnataka
+Bill No: FH/2024/0012
+Date: 15/01/2024
+
+Patient Details:
+Name: RAMESH KUMAR
+Age: 45
+UHID: UHID789012
+Policy: STAR HEALTH - POL123456
+
+PARTICULARS                     AMOUNT
+-----------------------------------------
+Room Charges (Private Ward)      ₹8,500.00
+Nursing Charges                ₹3,200.00
+Doctor Consultation            ₹5,000.00
+OT Charges                    ₹25,000.00
+Medicine & Pharmacy             ₹12,500.00
+Lab Tests                    ₹8,000.00
+Radiology (X-Ray)             ₹5,000.00
+Consumables                  ₹7,000.00
+Investigation Charges        ₹6,000.00
+
+SUBTOTAL                     ₹80,200.00
+DISCOUNT (10%)               ₹8,020.00
+TOTAL                       ₹72,180.00
+
+TREATMENT DETAILS:
+Diagnosis: I25.1 - Atherosclerotic heart disease
+Procedure: Coronary Angioplasty with Stent
+Duration: 3 days
+Discharge Status: Recovered
+
+Insurance Details:
+TPA: MediAssist TPA Pvt Ltd
+Insurer: Star Health and Allied Insurance Co Ltd
+Approved Amount: ₹65,000.00
+Patient Co-pay: ₹7,180.00
+
+---
+Hospital Seal
+Authorized Signatory
+Dr. S. SHARMA MBBS, MD (Cardiology)

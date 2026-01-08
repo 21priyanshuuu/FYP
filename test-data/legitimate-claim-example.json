@@ -1,0 +1,19 @@
+{
+  "Provider": "PRV44444",
+  "PotentialFraud": 0,
+  "BeneID": "BENE006",
+  "ClaimID": "CLM0006",
+  "ClaimStartDt": "2024-02-01",
+  "ClaimEndDt": "2024-02-03",
+  "InscClaimAmtReimbursed": 8500,
+  "DeductibleAmtPaid": 250,
+  "ClmDiagnosisCode_1": "J45.909",
+  "ClmProcedureCode_1": "99213",
+  "AdmitForDays": 2,
+  "IPAnnualReimbursementAmt": 25000,
+  "OPAnnualReimbursementAmt": 8000,
+  "Age": 52,
+  "WhetherDead": 0,
+  "ChronicCond_ObstrPulmonary": 1,
+  "ChronicCond_Depression": 0
+}

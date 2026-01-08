@@ -1,0 +1,19 @@
+{
+  "Provider": "PRV22222",
+  "PotentialFraud": 1,
+  "BeneID": "BENE004",
+  "ClaimID": "CLM0004",
+  "ClaimStartDt": "2023-12-01",
+  "ClaimEndDt": "2023-12-15",
+  "InscClaimAmtReimbursed": 35000,
+  "DeductibleAmtPaid": 500,
+  "ClmDiagnosisCode_1": "Z00.00",
+  "ClmProcedureCode_1": "99386",
+  "ClmProcedureCode_2": "80053",
+  "ClmProcedureCode_3": "84443",
+  "AdmitForDays": 14,
+  "IPAnnualReimbursementAmt": 85000,
+  "OPAnnualReimbursementAmt": 12000,
+  "Age": 35,
+  "WhetherDead": 0
+}

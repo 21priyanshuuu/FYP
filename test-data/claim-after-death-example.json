@@ -1,0 +1,19 @@
+{
+  "Provider": "PRV33333",
+  "PotentialFraud": 1,
+  "BeneID": "BENE005",
+  "ClaimID": "CLM0005",
+  "ClaimStartDt": "2024-01-20",
+  "ClaimEndDt": "2024-01-25",
+  "InscClaimAmtReimbursed": 22000,
+  "DeductibleAmtPaid": 300,
+  "ClmDiagnosisCode_1": "E11.9",
+  "ClmProcedureCode_1": "99214",
+  "AdmitForDays": 5,
+  "IPAnnualReimbursementAmt": 75000,
+  "OPAnnualReimbursementAmt": 15000,
+  "Age": 85,
+  "WhetherDead": 1,
+  "ChronicCond_Diabetes": 1,
+  "ChronicCond_Heartfailure": 0
+}
